@@ -1,4 +1,4 @@
-Welcome to the (임시)095A wiki!
+Welcome to the 095A wiki!
 
 
 활동 내역 정리.
@@ -14,4 +14,6 @@ Welcome to the (임시)095A wiki!
 - 본래 저희 조는 Jekyll 구성요소를 가져와서 조장 repository에 홈페이지를 만들었습니다. 그러나 이 방법으로는 조원들이 홈페이지를 수정할 수 없는 문제가 생겨서 다시 홈페이지를 095A 저장소에 만들게 되었습니다. 이 과정에서 수동으로 Pull - Add - Commit - push의 과정으로 html파일과 설정파일 등을 변경하는 git의 작동원리를 알게되었습니다.
 
 2017.05.21 StockTalk 사용법 문서 작성 및 홈페이지에 문서 다운로드 링크 추가 
+
+2017.05.30 StockTalk 다양한 이슈 발견 및 위키 페이지 추가
 
