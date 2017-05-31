@@ -17,6 +17,7 @@ Stocktalk 프로그램 사용법
 
 1. 우분투에는 파이선 2.7이 기본적으로 깔려 있다.
 
+```python
 sudo apt-get install python-pip
 
 을 이용하여 pip을 설치한다.
