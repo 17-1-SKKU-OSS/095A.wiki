@@ -1,6 +1,6 @@
 Stocktalk 프로그램 사용법
 
-[사전 준비 1]
+#[사전 준비 1]
 
 1. 트위터 아이디를 생성한다.
 
@@ -13,7 +13,7 @@ Stocktalk 프로그램 사용법
 5. 밑 항목에서 Access Token을 만든 후 Access Token 값과 Access Token Secret 값을 저장한다.
 
 
-[사전 준비 2]
+#[사전 준비 2]
 
 1. 우분투에는 파이선 2.7이 기본적으로 깔려 있다.
 
@@ -46,7 +46,7 @@ stocktalk-corpus
 
 
 
-[실제 코드 사용법]
+#[실제 코드 사용법]
 
 1. 편한 곳에 에디터로 .py파일을 만든다.
 
@@ -82,7 +82,7 @@ realtime=True, logTracker=True, logTweets=True, logSentiment=True, debug=True)
 5. 그다음 12~15줄의 Tesla, Snapchat 등의 부분은 검색할 단어이고
    리스트 안의 ‘TSLA’, ‘SNAP’ 등은 식별하고 저장할 파일 이름이다. 이를 원하는 대로 바꾸어준다.(변수명의 길이는 웬만하면 4글자 이하) 
 
-[실행 방법]
+#[실행 방법]
 1. 터미널 열기 
 2. cd를 이용해 stock파이썬 파일 잇는 곳으로 접근 
 3. sudo python (stock 파이썬 파일명)
