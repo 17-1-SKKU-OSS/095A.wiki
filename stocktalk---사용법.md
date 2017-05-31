@@ -18,6 +18,7 @@ Stocktalk 프로그램 사용법
 1. 우분투에는 파이선 2.7이 기본적으로 깔려 있다.
 ```python
 sudo apt-get install python-pip
+```
 
 을 이용하여 pip을 설치한다.
 
@@ -25,24 +26,29 @@ sudo apt-get install python-pip
 2. 다음을 설치한다.
 ```python
 pip install stocktalk
+```
 ```python
 pip install bokeh
+```
 ```python
 pip install nltk
+```
 ```python
 pip install tornado
+```
 ```python
 pip install tweepy
+```
 ```python
 pip install twython
-
+```
 혹시 설치가 거부되면 앞에 sudo를 붙인다.
 
 
 3. 다음 명령을 입력한다.
 ```python
 stocktalk-corpus
-
+```
 
 
 
@@ -74,7 +80,7 @@ path = "/Users/Anthony/Desktop/Data/"
 
 streaming(credentials, tickers, queries, refresh, path, \
 realtime=True, logTracker=True, logTweets=True, logSentiment=True, debug=True)
-
+```
 3. 먼저 4~7줄의 XXXXXXX 부분을 트위터 앱을 만들며 얻었던 키와 시크릿 등으로 바꾸어준다.
 
 4. 그 다음 밑에서 4번째의 로그가 저장될 path를 편한 곳으로 바꾸어준다. 
