@@ -91,4 +91,7 @@ realtime=True, logTracker=True, logTweets=True, logSentiment=True, debug=True)
 # 실행 방법 
 1. 터미널 열기 
 2. cd를 이용해 stock파이썬 파일 잇는 곳으로 접근 
-3. sudo python (stock 파이썬 파일명)
+3. 다음을 입력한다.
+```python
+sudo python (stock 파이썬 파일명)
+```
