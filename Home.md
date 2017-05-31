@@ -1,4 +1,4 @@
-Welcome to the 095A wiki!
+# Welcome to the 095A wiki!
 
 이 위키는 현재 3개의 페이지로 구성되어 있습니다.
 
