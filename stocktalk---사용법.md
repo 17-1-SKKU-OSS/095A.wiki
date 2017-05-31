@@ -16,7 +16,6 @@ Stocktalk 프로그램 사용법
 # 사전 준비 2 
 
 1. 우분투에는 파이선 2.7이 기본적으로 깔려 있다.
-
 ```python
 sudo apt-get install python-pip
 
@@ -24,24 +23,24 @@ sudo apt-get install python-pip
 
 
 2. 다음을 설치한다.
-
+```python
 pip install stocktalk
-
+```python
 pip install bokeh
-
+```python
 pip install nltk
-
+```python
 pip install tornado
-
+```python
 pip install tweepy
-
+```python
 pip install twython
 
 혹시 설치가 거부되면 앞에 sudo를 붙인다.
 
 
 3. 다음 명령을 입력한다.
-
+```python
 stocktalk-corpus
 
 
@@ -53,7 +52,7 @@ stocktalk-corpus
 
 2. 그 py파일에 다음을 입력한다.
 
-
+```python
 from stocktalk import streaming
 
 API_KEY = 'XXXXXXXXXX'
